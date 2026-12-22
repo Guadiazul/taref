@@ -1,6 +1,6 @@
 // Service worker: guarda la app para que abra rápido y se pueda instalar.
 // Siempre intenta bajar la versión nueva primero, así las mejoras llegan solas.
-const CACHE = 'taref-v1';
+const CACHE = 'taref-v2';
 const ARCHIVOS = ['./', 'index.html', 'config.js', 'api.js', 'app.js', 'taref.css', 'icons/banner-taref.jpg', 'wawapps.css', 'wawapps.js', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png'];
 
 self.addEventListener('install', e => {
