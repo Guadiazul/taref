@@ -1,0 +1,16 @@
+{
+  "name": "Taref",
+  "short_name": "Taref",
+  "description": "Seguimiento de mis tareas y proyectos de Postventa, conectado a mi planilla de Google.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b5d3b",
+  "theme_color": "#061a12",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
