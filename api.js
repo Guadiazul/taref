@@ -7,7 +7,7 @@
 (function () {
   const SCOPE = 'https://www.googleapis.com/auth/spreadsheets';
   const BASE = 'https://sheets.googleapis.com/v4/spreadsheets/';
-  const HOJAS = ['Tareas', 'Esperas', 'Reclamos', 'Fallas', 'Listas'];
+  const HOJAS = ['Tareas', 'Proyectos', 'Subtareas', 'Avances', 'Esperas', 'Reclamos', 'Fallas', 'Consultas', 'Listas'];
 
   /* ================= LOGIN (mismo token que las otras Wawapps) ================= */
   let token = null, tokenExp = 0, tokenClient = null, esperando = null;

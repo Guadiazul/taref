@@ -45,7 +45,7 @@ input.in:focus,select.in:focus,textarea.in:focus{box-shadow:0 0 0 3px rgba(141,1
 .main{min-width:0;padding:18px 28px 60px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;min-height:44px}
 .top h1{font:800 26px/1.1 var(--wa-font);margin:0;letter-spacing:-.01em}
-.top .sub{color:var(--wa-mute);font-size:13.5px;margin-top:3px}
+.top .subt{color:var(--wa-mute);font-size:13.5px;margin-top:3px}
 .top .wa-actions{gap:8px}
 .vista{max-width:1240px}
 
@@ -210,3 +210,65 @@ details.tablav summary{cursor:pointer;color:var(--wa-mute);font-size:12.5px;font
   .campos,.g2{grid-template-columns:1fr}
   .main{padding:14px 16px 60px}
 }
+
+/* ---------- Criterios de niveles ---------- */
+.criterio{margin-top:8px;background:rgba(141,198,63,.08);border:1px solid rgba(141,198,63,.25);border-radius:12px;padding:10px 12px;font-size:13px;line-height:1.45;color:var(--wa-ink)}
+.criterio b{color:var(--wa-lime)}
+.criterio .op{display:block;margin-top:4px;color:var(--wa-mute)}
+.criterio .op b{color:var(--wa-ink)}
+.criterio .ej{display:block;margin-top:4px;color:var(--wa-mute);font-style:italic}
+.criterio .regla{display:block;margin-top:6px;font-size:12px;color:#ffb27a}
+
+/* ---------- Botones segmentados y casillas ---------- */
+.seg{display:inline-flex;background:rgba(255,255,255,.06);border:1px solid var(--wa-line);border-radius:14px;padding:4px;gap:4px;margin-bottom:14px}
+.seg button{border:0;background:none;color:var(--wa-mute);font:700 14px var(--wa-font);padding:8px 14px;border-radius:10px;cursor:pointer}
+.seg button.on{background:var(--wa-lime);color:var(--wa-lime-ink)}
+.seg.chico{margin:0}
+.seg.chico button{font-size:13px;padding:7px 11px}
+.chks{display:flex;flex-wrap:wrap;gap:6px}
+.chk{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.06);border:1px solid var(--wa-line);border-radius:99px;padding:6px 12px;font:600 13px var(--wa-font);color:var(--wa-ink)!important;cursor:pointer}
+.chk input{width:16px!important;height:16px;padding:0!important;accent-color:var(--wa-lime)}
+
+/* ---------- Subtareas y avances ---------- */
+.subts{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.subt{display:flex;align-items:flex-start;gap:10px;background:rgba(255,255,255,.04);border:1px solid var(--wa-line);border-radius:12px;padding:8px 10px}
+.subt .txt{flex:1;font-size:14px;min-width:0}
+.subt .txt small{display:block;color:var(--wa-mute);font-size:12px}
+.subt.hecha .txt{color:var(--wa-mute)}
+.subt.hecha .d{text-decoration:line-through;text-decoration-color:rgba(255,255,255,.35)}
+.tilde{width:24px;height:24px;flex:none;border-radius:8px;border:2px solid var(--wa-lime);background:none;color:var(--wa-lime-ink);font-weight:900;cursor:pointer;line-height:1}
+.subt.hecha .tilde{background:var(--wa-lime)}
+.quitar{border:0;background:none;color:var(--wa-mute);font-size:18px;cursor:pointer;line-height:1;padding:2px 4px}
+.quitar:hover{color:var(--wa-soft-orange)}
+.nueva-linea{display:flex;gap:8px;align-items:center}
+.nueva-linea input{flex:1;font-family:var(--wa-font);font-size:14.5px!important;padding:9px 12px!important}
+.avs{display:flex;flex-direction:column;gap:4px;margin-top:10px}
+.av{display:flex;gap:10px;align-items:flex-start;font-size:14px;padding:6px 2px;border-bottom:1px solid var(--wa-line)}
+.av .fe{color:var(--wa-lime);font-weight:700;white-space:nowrap;font-size:12.5px;padding-top:1px}
+.av .txt{flex:1}
+.mini-prog{height:5px;background:rgba(255,255,255,.1);border-radius:3px;margin-top:7px;width:90px;overflow:hidden}
+.mini-prog i{display:block;height:100%;background:var(--wa-lime);border-radius:3px}
+.tabla tr.grupo td{background:rgba(141,198,63,.08);border-bottom:1px solid rgba(141,198,63,.25);cursor:default}
+.tabla tr.grupo:hover td{background:rgba(141,198,63,.08)}
+
+/* ---------- Proyectos ---------- */
+.proy{cursor:pointer;transition:border-color .15s}
+.proy:hover{border-color:rgba(141,198,63,.5)}
+.proy .obj{margin:8px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.prog{height:8px;background:rgba(255,255,255,.1);border-radius:4px;margin:12px 0 8px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--wa-lime);border-radius:4px}
+.proy .nums{display:flex;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--wa-mute)}
+.proy .nums b{color:var(--wa-ink)}
+
+/* ---------- Relatorio (papel) ---------- */
+.hoja .rel-res{background:#eaf2ed;border-radius:8px;padding:8px 12px;font-weight:700;color:#0b5d3b;font-size:13.5px;margin:14px 0 0}
+.hoja .rel-t{break-inside:avoid;margin:12px 0;padding-left:12px;border-left:3px solid #8dc63f}
+.hoja .rel-t h3{font:700 14px Figtree,Arial;margin:0;color:#1d2a23}
+.hoja .rel-meta{font-size:12px;color:#5b6b62;margin-top:2px}
+.hoja .rel-t ul{margin:6px 0 0;padding-left:18px}
+.hoja .rel-t li{font-size:13px;margin:2px 0}
+.hoja .rel-f{color:#1f7a4f;font-weight:700;font-size:12px}
+.hoja .rel-prox{font-size:13px;margin:6px 0 0}
+.hoja .rel-lista{padding-left:18px;margin:6px 0}
+.hoja .rel-lista li{margin:5px 0;break-inside:avoid}
+.hoja .tag{display:inline-block;background:#f47b20;color:#fff;border-radius:99px;font-size:10.5px;font-weight:700;padding:1px 7px;vertical-align:1px}
